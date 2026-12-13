@@ -1,0 +1,28 @@
+/*
+Theme Name: Земля Ленинградская
+Description: Каталог объектов наследия ЛО (ПМ.03 Вариант 7)
+Version: 1.0
+*/
+:root { --primary: #1b5e20; --bg: #f4f6f5; --card: #fff; --text: #1f2937; --border: #e5e7eb; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 16px; }
+.site-header { background: var(--primary); color: #fff; padding: 18px 0; margin-bottom: 24px; }
+.site-header a { color: #fff; text-decoration: none; font-size: 22px; font-weight: 700; }
+.filter-panel { background: var(--card); padding: 16px; border-radius: 8px; margin-bottom: 24px; border: 1px solid var(--border); }
+.filter-form { display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 12px; align-items: end; }
+.form-control { width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; }
+.btn { padding: 9px 16px; background: var(--primary); color: #fff; border: none; border-radius: 6px; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn-reset { background: #e5e7eb; color: var(--text); }
+.catalog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-bottom: 32px; }
+.card { background: var(--card); border-radius: 8px; border: 1px solid var(--border); overflow: hidden; display: flex; flex-direction: column; }
+.card-img { height: 140px; background: #d1fae5; display: flex; align-items: center; justify-content: center; color: var(--primary); font-weight: 700; font-size: 24px; }
+.card-body { padding: 14px; flex-grow: 1; display: flex; flex-direction: column; gap: 8px; }
+.card-meta { font-size: 12px; color: #6b7280; }
+.object-single { background: var(--card); padding: 24px; border-radius: 10px; border: 1px solid var(--border); margin-bottom: 32px; }
+.badge { background: #e8f5e9; color: var(--primary); padding: 4px 10px; border-radius: 12px; font-size: 13px; font-weight: 600; display: inline-block; margin-right: 6px; }
+.section-block { margin: 18px 0; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+.gallery-placeholder { height: 180px; background: #e5e7eb; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #6b7280; }
+#mini-map { height: 280px; width: 100%; border-radius: 8px; border: 1px solid var(--border); }
+.object-nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 20px; }
+.site-footer { text-align: center; padding: 20px 0; color: #6b7280; font-size: 13px; }
